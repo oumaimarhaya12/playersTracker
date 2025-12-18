@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+ENV/
+
+# PyCharm
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Données et modèles - NE PAS PUSH SUR GITHUB
+data/output_videos/*
+models/*.pt
+output/*
+*.mp4
+*.avi
+*.mov
+
+# Fichiers temporaires de test
+test_heatmap_output.png
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+*.tmp
